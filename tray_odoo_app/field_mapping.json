@@ -1,0 +1,17 @@
+{
+  "Category": "categ_id",
+  "Vendor": "seller_ids.partner_id",
+  "Cost": "list_price",
+  "Mass": "weight",
+  "Volume": "volume",
+  "Barcode": "barcode",
+  "Comments": "description",
+  "Description": "description_sale",
+  "Lead Time": "sale_delay",
+  "Raw Material": "bom_material.product_id",
+  "Raw Qty": "bom_material.product_qty",
+  "Process 1": "bom_operation_1.workcenter_id",
+  "Time 1": "bom_operation_1.time_cycle_manual",
+  "Process 2": "bom_operation_2.workcenter_id",
+  "Time 2": "bom_operation_2.time_cycle_manual"
+}

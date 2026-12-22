@@ -1,0 +1,33 @@
+# UTF-8
+#
+# Version/company metadata embedded into the exe (shows up under
+# Right-click -> Properties -> Details in Windows). Edit values here and
+# rerun the build to update it; this file itself is not executed.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x4,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+    ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'040904B0',
+        [StringStruct(u'CompanyName', u'Aktiv Software'),
+        StringStruct(u'FileDescription', u'Inventor Connector - Inventor to Odoo'),
+        StringStruct(u'FileVersion', u'1.0.0.0'),
+        StringStruct(u'InternalName', u'Inventor_Connector'),
+        StringStruct(u'LegalCopyright', u'Copyright (c) Aktiv Software'),
+        StringStruct(u'OriginalFilename', u'Inventor_Connector.exe'),
+        StringStruct(u'ProductName', u'Inventor Connector'),
+        StringStruct(u'ProductVersion', u'1.0.0.0')])
+      ]),
+    VarFileInfo([VarStruct(u'Translation', [1033, 1200])])
+  ]
+)

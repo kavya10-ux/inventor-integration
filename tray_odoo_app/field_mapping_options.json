@@ -1,0 +1,14 @@
+{
+  "missing_vendor": "create",
+  "missing_material": "create",
+  "missing_workcenter": "create",
+  "assembly_material": "ignore",
+  "editor_style": "classic",
+  "editor_animate_all": true,
+  "editor_show_builtin": true,
+  "editor_group_by": "category",
+  "units": {},
+  "bom_uom_mode": "",
+  "bom_uom_id": null,
+  "bom_uom_name": ""
+}

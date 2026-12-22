@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "name": "Sheet metal (Chapas): weight in kg",
+      "enabled": true,
+      "applies_to": "parts",
+      "match": "all",
+      "conditions": [
+        {
+          "property": "Materia Prima",
+          "op": "equals",
+          "value": "Chapas"
+        }
+      ],
+      "actions": [
+        {
+          "field": "bom_material.product_qty",
+          "mode": "property",
+          "source": "Peso"
+        },
+        {
+          "field": "bom_material.product_uom_id",
+          "mode": "fixed",
+          "value": "kg"
+        }
+      ]
+    },
+    {
+      "name": "Profiles (Perfilería): length in mm",
+      "enabled": true,
+      "applies_to": "parts",
+      "match": "all",
+      "conditions": [
+        {
+          "property": "Materia Prima",
+          "op": "equals",
+          "value": "Perfilería"
+        }
+      ],
+      "actions": [
+        {
+          "field": "bom_material.product_qty",
+          "mode": "property",
+          "source": "Cut list: LENGTH"
+        },
+        {
+          "field": "bom_material.product_uom_id",
+          "mode": "fixed",
+          "value": "mm"
+        }
+      ]
+    },
+    {
+      "name": "Castings (Fundición): 1 unit",
+      "enabled": true,
+      "applies_to": "parts",
+      "match": "all",
+      "conditions": [
+        {
+          "property": "Materia Prima",
+          "op": "equals",
+          "value": "Fundición"
+        }
+      ],
+      "actions": [
+        {
+          "field": "bom_material.product_qty",
+          "mode": "fixed",
+          "value": "1"
+        },
+        {
+          "field": "bom_material.product_uom_id",
+          "mode": "fixed",
+          "value": "Units"
+        }
+      ]
+    }
+  ]
+}

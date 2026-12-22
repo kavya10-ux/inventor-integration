@@ -1,0 +1,67 @@
+[
+  {
+    "file": "turbofan.png",
+    "title": "Turbofan engine",
+    "category": "Aerospace"
+  },
+  {
+    "file": "car_wheel.png",
+    "title": "Wheel & brake assembly",
+    "category": "Automotive"
+  },
+  {
+    "file": "gas_turbine_rotor.png",
+    "title": "Gas turbine rotor",
+    "category": "Turbine"
+  },
+  {
+    "file": "engine_block.png",
+    "title": "Inline-4 engine",
+    "category": "Automotive"
+  },
+  {
+    "file": "propeller.png",
+    "title": "Aircraft propeller",
+    "category": "Aerospace"
+  },
+  {
+    "file": "blisk.png",
+    "title": "Compressor blisk",
+    "category": "Turbine"
+  },
+  {
+    "file": "piston_rod.png",
+    "title": "Piston & connecting rod",
+    "category": "Engine"
+  },
+  {
+    "file": "landing_gear.png",
+    "title": "Nose landing gear",
+    "category": "Aerospace"
+  },
+  {
+    "file": "turbocharger.png",
+    "title": "Turbocharger",
+    "category": "Engine"
+  },
+  {
+    "file": "crankshaft.png",
+    "title": "Crankshaft",
+    "category": "Engine"
+  },
+  {
+    "file": "planetary_gear.png",
+    "title": "Planetary gear set",
+    "category": "Drivetrain"
+  },
+  {
+    "file": "shock_absorber.png",
+    "title": "Coil-over shock absorber",
+    "category": "Automotive"
+  },
+  {
+    "file": "gearbox.png",
+    "title": "Industrial gearbox",
+    "category": "Drivetrain"
+  }
+]
